@@ -1,0 +1,15 @@
+[package]
+name = "lovr_rs_bindings_codegen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+heck = "0.5.0"
+mlua = { version = "0.11.4", features = ["luajit", "vendored", "serde","send"] }
+prettyplease = "0.2.37"
+proc-macro2 = "1.0.103"
+quote = "1.0.41"
+serde = { version = "1.0.228", features = ["derive"] }
+syn = "2.0.108"
+unicode_names2 = "2.0.0"

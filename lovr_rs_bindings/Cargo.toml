@@ -1,0 +1,10 @@
+[package]
+name = "lovr_rs_bindings"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mlua = { version = "0.11.4", features = ["luajit", "module"] }
+
+[build-dependencies]
+lovr_rs_bindings_codegen = {path = "../lovr_rs_bindings_codegen"}

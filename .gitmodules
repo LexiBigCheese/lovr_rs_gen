@@ -1,0 +1,8 @@
+[submodule "lovr_rs_enums/lovr-docs"]
+	path = lovr_rs_enums/lovr-docs
+	url = https://github.com/bjornbytes/lovr-docs
+	branch = v0.18.0
+[submodule "lovr_rs_bindings/lovr-docs"]
+	path = lovr_rs_bindings/lovr-docs
+	url = https://github.com/bjornbytes/lovr-docs
+	branch = v0.18.0
